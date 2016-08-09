@@ -1,5 +1,5 @@
 
-**Grupo:** <<Nombre Grupo>>
+**Grupo:** Nombre Grupo
 
 **Integrantes**
 
