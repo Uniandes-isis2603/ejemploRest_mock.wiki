@@ -3,8 +3,8 @@
 
 **Integrantes**
 
-|Nombre | login uniandes |Rol |
-|-------|-------|------|
-|   |   |   | 
+|Nombre | login uniandes |Rol | Clase Asignada |
+|-------|-------|------|------|
+|   |   |   | |
 
 
